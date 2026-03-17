@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tải SISAP Giáo viên</title>
+
+<script>
+function detectDevice() {
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(userAgent)) {
+        window.location.href = "https://play.google.com/store/apps/details?id=vn.com.misa.sisapteacher&pcampaignid=web_share";
+    }
+
+    else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+        window.location.href = "https://apps.apple.com/vn/app/sisap-giáo-viên-giảng-dạy/id1508726464";
+    }
+
+    else {
+        window.location.href = "https://play.google.com/store/apps/details?id=vn.com.misa.sisapteacher&pcampaignid=web_share";
+    }
+}
+</script>
+</head>
+
+<body onload="detectDevice()">
+
+<h2>Đang chuyển tới trang tải SISAP Giáo viên...</h2>
+
+</body>
+</html>
